@@ -59,10 +59,10 @@ export default function Navbar() {
       <div className="container nav-inner">
         <a href="/" className="brand" aria-label="enVision Studio — home" onClick={close}>
           <Image
-            src="/image/logo-on-dark.png"
+            src="/brand/logo.png"
             alt="enVision Studio"
-            width={466}
-            height={113}
+            width=480
+            height=160
             className="brand-logo"
             priority
           />

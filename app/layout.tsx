@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import type { Metadata, Viewport } from 'next';
-import { Inter, Fraunces } from 'next/font/google';
+import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
 import { SITE } from '@/lib/content';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -13,12 +13,10 @@ const inter = Inter({
   variable: '--font-body',
 });
 
-const fraunces = Fraunces({
+const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
   display: 'swap',
-  weight: 'variable',
-  style: ['normal', 'italic'],
-  axes: ['opsz', 'SOFT', 'WONK'],
+  weight: ['500', '600', '700', '800'],
   variable: '--font-display',
 });
 
@@ -63,8 +61,8 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: '#0a1723',
-  colorScheme: 'light dark',
+  themeColor: '#ffffff',
+  colorScheme: 'light',
 };
 
 const jsonLd = {
@@ -92,7 +90,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en-NZ" className={`${inter.variable} ${fraunces.variable}`}>
+    <html lang="en-NZ" className={`${inter.variable} ${jakarta.variable}`}>
       <body>
         <a href="#main" className="skip-link">
           Skip to content

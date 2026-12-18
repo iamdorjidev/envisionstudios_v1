@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Reveal from './Reveal';
 import Icon from './Icon';
 import { PRIMARY_CTA } from '@/lib/content';
@@ -5,79 +6,96 @@ import { PRIMARY_CTA } from '@/lib/content';
 export default function Hero() {
   return (
     <section className="hero" id="home">
-      <div className="hero-grid-bg" aria-hidden="true" />
+      <div className="hero-bg" aria-hidden="true">
+        <span className="hero-glow hero-glow--blue" />
+        <span className="hero-glow hero-glow--red" />
+        <span className="hero-dots" />
+      </div>
+
       <div className="container hero-inner">
         <div className="hero-copy">
-          <Reveal as="p" className="eyebrow">
-            Auckland, New Zealand
+          <Reveal as="p" className="hero-pill">
+            <span className="hero-pill-dot" /> Web studio · Auckland, New Zealand
           </Reveal>
 
           <Reveal as="h1" className="hero-title" delay={60}>
-            Websites and systems that get{' '}
-            <span className="accent">your business more customers</span>
+            We design and build websites that{' '}
+            <span className="accent">turn visitors into customers</span>
           </Reveal>
 
           <Reveal as="p" className="hero-sub" delay={120}>
-            Fewer missed enquiries, less manual admin, more paying customers — websites and business
-            systems built for Auckland businesses, from the North Shore to Manukau.
+            Websites, booking systems and business tools for Auckland businesses. You get fewer missed
+            enquiries and less admin, and you can see where every job stands.
           </Reveal>
+
           <Reveal className="hero-actions" delay={180}>
             <a href="/contact" className="btn btn-primary btn-lg">
               {PRIMARY_CTA} <Icon name="arrowRight" size={16} />
             </a>
-            <a href="#services" className="btn btn-ghost btn-lg">
-              View Services
+            <a href="#work" className="btn btn-ghost btn-lg">
+              See our work
             </a>
           </Reveal>
-          <Reveal as="p" className="hero-tagline" delay={240}>
-            Websites <span>•</span> Web Applications <span>•</span> Business Systems
+
+          <Reveal as="ul" className="hero-trust" delay={240}>
+            <li>
+              <Icon name="check" size={14} /> Fixed quote up front
+            </li>
+            <li>
+              <Icon name="check" size={14} /> Local Auckland team
+            </li>
+            <li>
+              <Icon name="check" size={14} /> Live sites, not mock-ups
+            </li>
           </Reveal>
         </div>
 
-        <Reveal className="hero-visual" delay={160}>
-          <div className="mock" aria-hidden="true">
-            <div className="mock-bar">
-              <span />
-              <span />
-              <span />
-              <div className="mock-url">yourbusiness.co.nz</div>
+        <Reveal className="hero-visual" delay={140}>
+          <div className="hero-stage" aria-hidden="true">
+            <span className="hero-ring" />
+            <span className="hero-ring hero-ring--2" />
+            <Image
+              src="/brand/mark.png"
+              alt=""
+              width={595}
+              height={442}
+              className="hero-mark"
+              priority
+            />
+
+            <div className="float-card float-card--enquiry">
+              <span className="float-icon float-icon--red">
+                <Icon name="mail" size={16} />
+              </span>
+              <div>
+                <b>New enquiry</b>
+                <span>Kitchen renovation · just now</span>
+              </div>
             </div>
-            <div className="mock-body">
-              <div className="mock-side">
-                <i />
-                <i />
-                <i />
-                <i />
+
+            <div className="float-card float-card--booking">
+              <span className="float-icon float-icon--blue">
+                <Icon name="calendar" size={16} />
+              </span>
+              <div>
+                <b>Booking confirmed</b>
+                <span>Thu 10:30am · paid online</span>
               </div>
-              <div className="mock-main">
-                <div className="mock-stats">
-                  <div>
-                    <b>Bookings</b>
-                    <s>128</s>
-                  </div>
-                  <div>
-                    <b>Revenue</b>
-                    <s>$14.6k</s>
-                  </div>
-                  <div>
-                    <b>Clients</b>
-                    <s>312</s>
-                  </div>
-                </div>
-                <div className="mock-chart">
-                  <span style={{ height: '40%' }} />
-                  <span style={{ height: '65%' }} />
-                  <span style={{ height: '50%' }} />
-                  <span style={{ height: '82%' }} />
-                  <span style={{ height: '58%' }} />
-                  <span style={{ height: '72%' }} />
-                </div>
-                <div className="mock-rows">
-                  <i />
-                  <i />
-                  <i />
-                </div>
-              </div>
+            </div>
+
+            <div className="float-card float-card--stats">
+              <span className="float-label">Enquiries this month</span>
+              <strong>
+                48 <em>+32%</em>
+              </strong>
+              <span className="float-bars">
+                <i style={{ height: '35%' }} />
+                <i style={{ height: '50%' }} />
+                <i style={{ height: '42%' }} />
+                <i style={{ height: '68%' }} />
+                <i style={{ height: '60%' }} />
+                <i style={{ height: '88%' }} />
+              </span>
             </div>
           </div>
         </Reveal>

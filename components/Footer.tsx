@@ -9,10 +9,10 @@ export default function Footer() {
       <div className="container footer-inner">
         <div className="footer-brand">
           <Image
-            src="/image/logo-on-dark.png"
+            src="/brand/logo-dark.png"
             alt="enVision Studio"
-            width={466}
-            height={113}
+            width=480
+            height=160
             className="brand-logo"
           />
           <p>{SITE.positioning}</p>
