@@ -1,27 +1,35 @@
 import type { ReactNode } from 'react';
 import type { Metadata, Viewport } from 'next';
-import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
+import { Manrope, Cormorant_Garamond, Montserrat } from 'next/font/google';
 import { SITE } from '@/lib/content';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import MobileCallBar from '@/components/MobileCallBar';
 import './globals.css';
 
-const inter = Inter({
+const manrope = Manrope({
   subsets: ['latin'],
   display: 'swap',
   variable: '--font-body',
 });
 
-const jakarta = Plus_Jakarta_Sans({
+const montserrat = Montserrat({
   subsets: ['latin'],
   display: 'swap',
-  weight: ['500', '600', '700', '800'],
+  weight: ['700', '800'],
+  variable: '--font-brand',
+});
+
+const cormorant = Cormorant_Garamond({
+  subsets: ['latin'],
+  display: 'swap',
+  weight: ['500', '600', '700'],
+  style: ['normal', 'italic'],
   variable: '--font-display',
 });
 
 const description =
-  'Websites and business systems that get Auckland businesses more customers. We design and build things that turn visitors into enquiries and make it easier to win and keep the work — a small team based in Auckland.';
+  'Websites, business systems and graphic design that get Auckland businesses more customers. We design and build things that turn visitors into enquiries and make it easier to win and keep the work — a small team based in Auckland.';
 
 const title = 'Websites & Business Systems for Auckland Businesses';
 
@@ -42,6 +50,9 @@ export const metadata: Metadata = {
     'small business website Auckland',
     'booking system developer Auckland',
     'website development New Zealand',
+    'logo design Auckland',
+    'graphic design Auckland',
+    'social media post design',
   ],
   alternates: { canonical: '/' },
   openGraph: {
@@ -84,13 +95,14 @@ const jsonLd = {
   makesOffer: [
     'Business Websites',
     'Business Systems',
+    'Graphic Design & Branding',
     'Ongoing Support',
   ].map((name) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name } })),
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en-NZ" className={`${inter.variable} ${jakarta.variable}`}>
+    <html lang="en-NZ" className={`${manrope.variable} ${cormorant.variable} ${montserrat.variable}`}>
       <body>
         <a href="#main" className="skip-link">
           Skip to content

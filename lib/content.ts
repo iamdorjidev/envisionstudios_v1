@@ -31,7 +31,7 @@ export const SITE = {
   phone: '022 678 3308',
   phoneHref: 'tel:+64226783308',
   location: 'Auckland, New Zealand',
-  positioning: 'Websites • Web Applications • Business Systems',
+  positioning: 'Websites • Business Systems • Graphic Design',
 } as const;
 
 /** Primary conversion CTA, used verbatim everywhere it appears. */
@@ -68,6 +68,12 @@ export const SERVICES = [
     icon: 'database',
     title: 'Business Systems',
     text: 'Booking, job tracking, customer records — whatever your business needs to run smoother and win more work.',
+    priceLabel: 'Custom quote',
+  },
+  {
+    icon: 'pen',
+    title: 'Graphic Design & Branding',
+    text: 'Logo design, banners, posters, social media posts and more — a consistent, professional look across everything your customers see.',
     priceLabel: 'Custom quote',
   },
   {
@@ -191,6 +197,9 @@ export const SERVICE_OPTIONS = [
   'Business management system',
   'Booking & payment solution',
   'Website maintenance / redesign',
+  'Logo design & branding',
+  'Banners, posters & print design',
+  'Social media post design',
   'Not sure yet',
 ] as const;
 

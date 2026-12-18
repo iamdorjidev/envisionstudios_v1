@@ -61,8 +61,8 @@ export default function Navbar() {
           <Image
             src="/brand/logo.png"
             alt="enVision Studio"
-            width=480
-            height=160
+            width={480}
+            height={160}
             className="brand-logo"
             priority
           />

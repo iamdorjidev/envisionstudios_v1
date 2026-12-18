@@ -11,8 +11,8 @@ export default function Footer() {
           <Image
             src="/brand/logo-dark.png"
             alt="enVision Studio"
-            width=480
-            height=160
+            width={480}
+            height={160}
             className="brand-logo"
           />
           <p>{SITE.positioning}</p>

@@ -10,6 +10,7 @@ export type IconName =
   | 'code'
   | 'chat'
   | 'globe'
+  | 'pen'
   | 'layout'
   | 'database'
   | 'card'
@@ -58,6 +59,14 @@ const PATHS: Record<IconName, ReactNode> = {
     <>
       <rect x="3" y="5" width="18" height="14" rx="2" />
       <path d="M3 10h18M7 15h4" />
+    </>
+  ),
+  pen: (
+    <>
+      <path d="M12 2.5l6 7-3.5 8.5h-5L6 9.5z" />
+      <path d="M12 2.5v8" />
+      <circle cx="12" cy="11.5" r="1.3" />
+      <path d="M9 21.5h6v-3.5H9z" />
     </>
   ),
   wrench: <path d="M14.5 6a3.5 3.5 0 00-4.6 4.6L4 16.5V20h3.5l5.9-5.9A3.5 3.5 0 0018 9.5c0-.5-.1-1-.3-1.4l-2.4 2.4-1.8-1.8 2.4-2.4c-.4-.2-.9-.3-1.4-.3z" />,
