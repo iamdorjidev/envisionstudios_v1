@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import { NAV_LINKS, PRIMARY_CTA, SITE } from '@/lib/content';
 import Icon from './Icon';
+import Wordmark from './Wordmark';
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -58,14 +59,17 @@ export default function Navbar() {
     <header className={`navbar${scrolled ? ' is-scrolled' : ''}`}>
       <div className="container nav-inner">
         <a href="/" className="brand" aria-label="enVision Studio — home" onClick={close}>
-          <Image
-            src="/brand/logo.png"
-            alt="enVision Studio"
-            width={480}
-            height={160}
-            className="brand-logo"
-            priority
-          />
+          <span className="brand-lockup">
+            <Image
+              src="/brand/mark.png"
+              alt=""
+              width={1187}
+              height={880}
+              className="brand-mark"
+              priority
+            />
+            <Wordmark />
+          </span>
         </a>
 
         <div className="nav-right">

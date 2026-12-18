@@ -16,7 +16,7 @@ const manrope = Manrope({
 const montserrat = Montserrat({
   subsets: ['latin'],
   display: 'swap',
-  weight: ['700', '800'],
+  weight: ['600', '700', '800'],
   variable: '--font-brand',
 });
 

@@ -1,96 +1,96 @@
 /* Generated from public/brand/mark.png: the logo mark split into layers.
    Stacked at these positions (percent of the mark box) they rebuild the mark exactly. */
-export const MARK_SIZE = { width: 595, height: 442 } as const;
+export const MARK_SIZE = { width: 1187, height: 880 } as const;
 
 export const MARK_PARTS = [
   {
     "name": "body",
-    "src": "/brand/mark-parts/body.png",
+    "src": "/brand/mark-parts/body.webp",
     "left": 0.0,
-    "top": 22.172,
-    "width": 98.992,
-    "w": 589,
-    "h": 344
+    "top": 15.455,
+    "width": 100.0,
+    "w": 1187,
+    "h": 744
   },
   {
     "name": "arc",
-    "src": "/brand/mark-parts/arc.png",
+    "src": "/brand/mark-parts/arc.webp",
     "left": 0.0,
-    "top": 14.932,
+    "top": 14.773,
     "width": 100.0,
-    "w": 595,
-    "h": 376
+    "w": 1187,
+    "h": 750
   },
   {
     "name": "keys",
-    "src": "/brand/mark-parts/keys.png",
-    "left": 11.429,
-    "top": 38.462,
-    "width": 76.807,
-    "w": 457,
-    "h": 261
+    "src": "/brand/mark-parts/keys.webp",
+    "left": 11.542,
+    "top": 38.409,
+    "width": 76.917,
+    "w": 913,
+    "h": 519
   },
   {
     "name": "swoosh",
-    "src": "/brand/mark-parts/swoosh.png",
-    "left": 4.202,
-    "top": 27.149,
-    "width": 60.84,
-    "w": 362,
-    "h": 310
+    "src": "/brand/mark-parts/swoosh.webp",
+    "left": 4.297,
+    "top": 26.932,
+    "width": 60.826,
+    "w": 722,
+    "h": 618
   },
   {
     "name": "nib",
-    "src": "/brand/mark-parts/nib.png",
-    "left": 41.681,
-    "top": 40.498,
-    "width": 16.807,
-    "w": 100,
-    "h": 139
+    "src": "/brand/mark-parts/nib.webp",
+    "left": 41.786,
+    "top": 40.341,
+    "width": 16.428,
+    "w": 195,
+    "h": 276
   },
   {
     "name": "pixel-1",
-    "src": "/brand/mark-parts/pixel-1.png",
-    "left": 80.168,
+    "src": "/brand/mark-parts/pixel-1.webp",
+    "left": 80.455,
     "top": 0.0,
-    "width": 16.134,
-    "w": 96,
-    "h": 103
+    "width": 16.007,
+    "w": 190,
+    "h": 189
   },
   {
     "name": "pixel-2",
-    "src": "/brand/mark-parts/pixel-2.png",
-    "left": 77.815,
-    "top": 1.357,
-    "width": 4.37,
-    "w": 26,
-    "h": 33
+    "src": "/brand/mark-parts/pixel-2.webp",
+    "left": 78.096,
+    "top": 1.136,
+    "width": 3.875,
+    "w": 46,
+    "h": 45
   },
   {
     "name": "pixel-3",
-    "src": "/brand/mark-parts/pixel-3.png",
-    "left": 70.588,
-    "top": 11.086,
-    "width": 6.218,
-    "w": 37,
-    "h": 38
+    "src": "/brand/mark-parts/pixel-3.webp",
+    "left": 70.851,
+    "top": 10.909,
+    "width": 5.981,
+    "w": 71,
+    "h": 73
   },
   {
     "name": "pixel-4",
-    "src": "/brand/mark-parts/pixel-4.png",
-    "left": 94.958,
-    "top": 17.873,
-    "width": 5.042,
-    "w": 30,
-    "h": 25
+    "src": "/brand/mark-parts/pixel-4.webp",
+    "left": 95.535,
+    "top": 17.614,
+    "width": 4.465,
+    "w": 53,
+    "h": 48
   },
   {
     "name": "pixel-5",
-    "src": "/brand/mark-parts/pixel-5.png",
-    "left": 81.345,
-    "top": 26.244,
-    "width": 14.286,
-    "w": 85,
-    "h": 87
+    "src": "/brand/mark-parts/pixel-5.webp",
+    "left": 81.634,
+    "top": 26.477,
+    "width": 14.069,
+    "w": 167,
+    "h": 168
   }
 ] as const;

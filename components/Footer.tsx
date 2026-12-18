@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import Wordmark from './Wordmark';
 import { SITE, NAV_LINKS, PRIMARY_CTA } from '@/lib/content';
 
 export default function Footer() {
@@ -8,13 +9,10 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer-inner">
         <div className="footer-brand">
-          <Image
-            src="/brand/logo-dark.png"
-            alt="enVision Studio"
-            width={480}
-            height={160}
-            className="brand-logo"
-          />
+          <span className="brand-lockup" role="img" aria-label="enVision Studio">
+            <Image src="/brand/mark-dark.png" alt="" width={1187} height={880} className="brand-mark" />
+            <Wordmark tone="dark" />
+          </span>
           <p>{SITE.positioning}</p>
           <p className="footer-loc">{SITE.location}</p>
         </div>

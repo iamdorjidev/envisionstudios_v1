@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react';
-import Image from 'next/image';
 import Icon from './Icon';
+import Wordmark from './Wordmark';
 import { PRIMARY_CTA } from '@/lib/content';
 import { MARK_PARTS, MARK_SIZE } from '@/lib/mark-parts';
 
@@ -87,14 +87,10 @@ export default function Hero() {
             <span className="hero-title-red">Our Technology</span>
           </h1>
 
-          <Image
-            src="/brand/wordmark.png"
-            alt="enVision Studio"
-            width={594}
-            height={178}
-            className="hero-wordmark"
-            priority
-          />
+          <p className="hero-wordmark">
+            <span className="sr-only">enVision Studio</span>
+            <Wordmark />
+          </p>
 
           <p className="hero-sub">
             Websites, business systems, logos, banners and social media designs for Auckland businesses, made by a
