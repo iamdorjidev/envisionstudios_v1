@@ -309,13 +309,21 @@ main#main > .section:first-child {
   position: fixed;
   inset: 0 0 auto 0;
   z-index: 1000;
-  background: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid transparent;
   transition:
     box-shadow 0.3s var(--ease),
     border-color 0.3s var(--ease);
+}
+/* The blur lives on a pseudo-element: backdrop-filter on .navbar itself would
+   trap the fixed mobile menu panel inside the navbar's 76px box. */
+.navbar::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
 .navbar.is-scrolled {
   border-bottom-color: var(--bd);
