@@ -10,7 +10,7 @@ export default function Footer() {
       <div className="container footer-inner">
         <div className="footer-brand">
           <span className="brand-lockup" role="img" aria-label="enVision Studio">
-            <Image src="/brand/mark-dark.png" alt="" width={1187} height={880} className="brand-mark" />
+            <Image src="/brand/mark.png" alt="" width={757} height={386} className="brand-mark" />
             <Wordmark tone="dark" />
           </span>
           <p>{SITE.positioning}</p>

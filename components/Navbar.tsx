@@ -63,8 +63,8 @@ export default function Navbar() {
             <Image
               src="/brand/mark.png"
               alt=""
-              width={1187}
-              height={880}
+              width={757}
+              height={386}
               className="brand-mark"
               priority
             />

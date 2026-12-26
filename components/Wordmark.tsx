@@ -1,6 +1,6 @@
 /**
- * The "enVision STUDIO" wordmark set as live text in the brand font, so it
- * stays sharp at any size. Size it with font-size on the element or a parent.
+ * The "enVision STUDIO" wordmark from the logo artwork. Sized by font-size on
+ * the element or a parent, so it scales with the surrounding lockup.
  */
 export default function Wordmark({
   tone = 'light',
@@ -10,11 +10,15 @@ export default function Wordmark({
   className?: string;
 }) {
   return (
-    <span className={`wordmark wordmark--${tone}${className ? ` ${className}` : ''}`} aria-hidden="true">
-      <span className="wordmark-name">
-        en<span className="wordmark-v">V</span>ision
-      </span>
-      <span className="wordmark-studio">STUDIO</span>
-    </span>
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={tone === 'dark' ? '/brand/wordmark-dark.png' : '/brand/wordmark.png'}
+      alt=""
+      aria-hidden="true"
+      width={857}
+      height={209}
+      className={`wordmark-img${className ? ` ${className}` : ''}`}
+      draggable={false}
+    />
   );
 }

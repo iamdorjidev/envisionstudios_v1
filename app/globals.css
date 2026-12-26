@@ -1586,47 +1586,6 @@ main#main > .section:first-child {
   font-size: 24px;
   margin-bottom: 18px;
 }
-.wordmark {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: stretch;
-  font-family: var(--font-brand), var(--font-body-stack);
-  line-height: 1;
-  color: var(--navy);
-}
-.wordmark--dark {
-  color: #ffffff;
-}
-.wordmark-name {
-  font-weight: 700;
-  font-size: 1em;
-  letter-spacing: -0.035em;
-}
-.wordmark-v {
-  color: var(--red);
-}
-.wordmark--dark .wordmark-v {
-  color: #ff3b46;
-}
-.wordmark-studio {
-  display: flex;
-  align-items: center;
-  gap: 0.6em;
-  margin-top: 0.12em;
-  font-size: 0.34em;
-  font-weight: 600;
-  letter-spacing: 0.32em;
-  /* letter-spacing adds trailing space after the last letter; balance it */
-  padding-left: 0.32em;
-}
-.wordmark-studio::before,
-.wordmark-studio::after {
-  content: '';
-  flex: 1;
-  height: 0.12em;
-  min-height: 1px;
-  background: currentColor;
-}
 @media (max-width: 640px) {
   .brand-lockup {
     font-size: 19px;
@@ -1646,4 +1605,23 @@ main#main > .section:first-child {
   display: block;
   line-height: 1;
   margin-top: clamp(20px, 2.6vw, 30px);
+}
+
+/* ---------- Logo artwork wordmark ---------- */
+.wordmark-img {
+  display: block;
+  height: 1.5em;
+  width: auto;
+  max-width: none;
+}
+.brand-mark {
+  height: 1.9em;
+}
+.hero-wordmark .wordmark-img {
+  height: 1.35em;
+}
+@media (max-width: 960px) {
+  .hero-wordmark .wordmark-img {
+    margin: 0 auto;
+  }
 }

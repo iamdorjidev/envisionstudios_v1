@@ -7,17 +7,16 @@ import { MARK_PARTS, MARK_SIZE } from '@/lib/mark-parts';
 /* Where each piece of the mark flies in from, and when. The pieces end at
    rest in their exact positions, so the finished stack is the real logo. */
 const PART_MOTION: Record<string, { x: string; y: string; r: string; s: string; d: number }> = {
-  body: { x: '0', y: '8%', r: '0deg', s: '0.7', d: 0.2 },
-  arc: { x: '-18%', y: '-30%', r: '-24deg', s: '1', d: 0.6 },
-  keys: { x: '0', y: '0', r: '0deg', s: '1.4', d: 1.0 },
-  swoosh: { x: '-30%', y: '20%', r: '-140deg', s: '0.6', d: 1.3 },
-  nib: { x: '0', y: '-140%', r: '0deg', s: '1', d: 1.75 },
+  'lid-navy': { x: '-45%', y: '10%', r: '-18deg', s: '0.9', d: 0.2 },
+  'lid-red': { x: '40%', y: '-35%', r: '16deg', s: '0.9', d: 0.55 },
+  iris: { x: '0', y: '0', r: '-180deg', s: '0.2', d: 1.0 },
+  streak: { x: '-60%', y: '45%', r: '0deg', s: '0.6', d: 1.5 },
 };
 
 function partMotion(name: string, i: number) {
   if (PART_MOTION[name]) return PART_MOTION[name];
   // pixel squares: shoot in one by one from the top right
-  return { x: `${260 + i * 30}%`, y: `${-220 - i * 25}%`, r: `${90 + i * 30}deg`, s: '0.4', d: 2.1 + (i - 5) * 0.12 };
+  return { x: `${260 + i * 30}%`, y: `${-220 - i * 25}%`, r: `${90 + i * 30}deg`, s: '0.4', d: 1.95 + (i - 4) * 0.1 };
 }
 
 export default function Hero() {
